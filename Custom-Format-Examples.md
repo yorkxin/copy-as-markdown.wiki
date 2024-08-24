@@ -1,5 +1,7 @@
 NOTE: this is a brainstorming, not a feature yet.
 
+Template in Mustache language.
+
 ## Reference Style
 
 ```
