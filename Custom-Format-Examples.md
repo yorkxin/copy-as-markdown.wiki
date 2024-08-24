@@ -4,7 +4,7 @@ NOTE: this is a brainstorming, not a feature yet.
 
 ```
 {{#links}}
- - [{{title}}][{{number}}]
+- [{{title}}][{{number}}]
 {{/links}}
 
 {{#links}}
