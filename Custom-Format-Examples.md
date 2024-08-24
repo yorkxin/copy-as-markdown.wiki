@@ -48,6 +48,27 @@ NOTE: this is a brainstorming, not a feature yet.
 3. [Example 4](https://example.com/4)
 ```
 
+## Simple Texts
+
+Commonly used on some hacker-friendly news websites...
+
+```
+{{#links}}[{{@index}}]{{/links}}
+
+{{#links}}
+[{{@index}}]:{{url}}
+{{/links}}
+```
+
+```
+[0][1][2][3]
+
+[0]:https://example.com/1
+[1]:https://example.com/2
+[2]:https://example.com/3
+[3]:https://example.com/4
+```
+
 ## Org Mode
 
 ```
