@@ -28,7 +28,7 @@ Template in Mustache language.
 
 Use `{{ol}}` for the current 1-based index of nesting. 
 
-Note that, according to Markdown spec, nested items must have leading spaces + 1 more than the leading texts of its parent. For example, if the parent is `123. `, then its child should have five leading spaces, e.g. `     1.`, because `123.` is four characters.
+Note that, according to Markdown spec, nested items must have leading spaces + 1 more than the leading texts of its parent. For example, if the parent is `10. `, then its child should have four leading spaces, e.g. `    1.`, because `10.` is three characters. If you are sure that you will not export more than 100 tabs in a group, use 4 leading spaces.
 
 ```
 {{#groups}}
