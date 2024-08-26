@@ -26,17 +26,21 @@ Template in Mustache language.
 
 ## Ordered List (Grouped)
 
+Use `{{ol}}` for the current 1-based index of nesting. 
+
+Note that, according to Markdown spec, nested items must have leading spaces + 1 more than the leading texts of its parent. For example, if the parent is `123. `, then its child should have five leading spaces, e.g. `     1.`, because `123.` is four characters.
+
 ```
 {{#groups}}
 {{#is_ungrouped}}
 {{#links}}
-{{number}}. [{{title}}]({{url}})
+{{ol}}. [{{title}}]({{url}})
 {{/links}}
 {{/is_ungrouped}}
 {{^is_ungrouped}}
-{{number}}. {{name}}
+{{ol}}. {{name}}
 {{#links}}
-  {{number}}. [{{title}}]({{url}})
+   {{ol}}. [{{title}}]({{url}})
 {{/links}}
 {{/is_ungrouped}}
 {{/groups}}
@@ -44,10 +48,12 @@ Template in Mustache language.
 
 ```
 1. [Example 1](https://example.com/1)
-2. Group A
-  1. [Example 2](https://example.com/2)
-  2. [Example 3](https://example.com/3)
-3. [Example 4](https://example.com/4)
+2. [Example 2](https://example.com/2)
+3. My Group
+   1. [Example 3](https://example.com/3)
+   2. [Example 4](https://example.com/4)
+4. [Example 5](https://example.com/5)
+5. [Example 6](https://example.com/6)
 ```
 
 ## Simple Texts
