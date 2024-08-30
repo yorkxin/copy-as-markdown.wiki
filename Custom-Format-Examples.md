@@ -1,4 +1,4 @@
-NOTE: this is a brainstorming, not a feature yet.
+NOTE: this feature is supported on v3.1.0 or later.
 
 Template in Mustache language.
 
