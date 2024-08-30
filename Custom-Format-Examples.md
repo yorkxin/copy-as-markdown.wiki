@@ -2,6 +2,57 @@ NOTE: this feature is supported on v3.1.0 or later.
 
 Template in Mustache language.
 
+<details><summary>Example Input: List of links without grouping</summary>
+<pre><code>
+{
+  "links": [
+    { "title": "Example 1", "url": "https://example.com/1", "number":1 },
+    { "title": "Example 2", "url": "https://example.com/2", "number":2 },
+    { "title": "Example 3", "url": "https://example.com/3", "number":3 },
+    { "title": "Example 4", "url": "https://example.com/4", "number":4 }
+  ],
+  "grouped":[
+    { "title": "Example 1", "url": "https://example.com/1", "number":1, "isGroup": false, "links": [] },
+    { "title": "Example 2", "url": "https://example.com/2", "number":2, "isGroup": false, "links": [] },
+    { "title": "Example 3", "url": "https://example.com/3", "number":3, "isGroup": false, "links": [] },
+    { "title": "Example 4", "url": "https://example.com/4", "number":4, "isGroup": false, "links": [] }
+  ]
+}
+</code></pre>
+</details>
+
+
+<details><summary>Example Input: List of links with grouping</summary>
+<pre><code>
+{
+"links": [
+  {"title": "Example 1", "url": "https://example.com/1", "number": 1},
+  {"title": "Example 2", "url": "https://example.com/2", "number": 2},
+  {"title": "Example 3", "url": "https://example.com/3", "number": 3},
+  {"title": "Example 4", "url": "https://example.com/4", "number": 4},
+  {"title": "Example 5", "url": "https://example.com/5", "number": 5},
+  {"title": "Example 6", "url": "https://example.com/6", "number": 6},
+  {"title": "Example 7", "url": "https://example.com/7", "number": 7}
+],
+"grouped": [
+  {"title": "Example 1", "url": "https://example.com/1", "isGroup": false, "number": 1, "links": []},
+  {"title": "Example 2", "url": "https://example.com/2", "isGroup": false, "number": 2, "links": []},
+  {
+    "title": "Group 1", "url": null, "isGroup": true, "number": 3,
+    "links": [
+      {"title": "Example 3", "url": "https://example.com/3", "isGroup": false, "number": 1, "links": []},
+      {"title": "Example 4", "url": "https://example.com/4", "isGroup": false, "number": 2, "links": []},
+      {"title": "Example 5", "url": "https://example.com/5", "isGroup": false, "number": 3, "links": []}
+    ]
+  },
+  {"title": "Example 6", "url": "https://example.com/6", "isGroup": false, "number": 4, "links": []},
+  {"title": "Example 7", "url": "https://example.com/7", "isGroup": false, "number": 5, "links": []}
+]
+}
+</code></pre>
+</details>
+
+
 ## Reference Style
 
 ```
